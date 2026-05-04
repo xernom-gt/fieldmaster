@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# env files (contains API keys!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# build output (may contain baked-in keys)
+dist/
+
+# editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
